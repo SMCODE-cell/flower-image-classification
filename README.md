@@ -1,5 +1,5 @@
 # flower-image-classification
-Flower image classification using AlexNet, ResNet, and TinyViT deep learning models.
+Flower image classification using AlexNet, ResNet, and Standard ViT deep learning models.
 # 🌸 Flower Image Classification using Deep Learning
 
 ## 📌 Overview
